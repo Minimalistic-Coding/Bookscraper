@@ -15,9 +15,9 @@ For every product listing, the scraper visits the individual product detail page
 
 | Name | Price | Rating | Availability | Cover |
 | :--- | :--- | :--- | :--- | :--- |
-| A Light in the Attic | £51.77 | Rating: Three / Five | In stock (22 available) | `https://toscrape.com` |
-| Tipping the Velvet | £53.74 | Rating: One / Five | In stock (20 available) | `https://toscrape.com` |
-| Soumission | £50.10 | Rating: One / Five | In stock (20 available) | `https://toscrape.com` |
+| A Light in the Attic | £51.77 | Rating: Three / Five | In stock (22 available) | `https://books.toscrape.com/media/cache/fe/72/fe72f0532301ec28892ae79a629a293c.jpg` |
+| Tipping the Velvet | £53.74 | Rating: One / Five | In stock (20 available) | `https://books.toscrape.com/media/cache/08/e9/08e94f3731d7d6b760dfbfbc02ca5c62.jpg` |
+| Soumission | £50.10 | Rating: One / Five | In stock (20 available) | `https://books.toscrape.com/media/cache/ee/cf/eecfe998905e455df12064dba399c075.jpg` |
 
 *(Full product descriptions and additional rows are included in [`sample_data/sample_csv_output.csv`](./sample_data/sample_csv_output.csv).)*
 
@@ -31,7 +31,7 @@ For every product listing, the scraper visits the individual product detail page
 
 ### 1. Clone the repository and install dependencies
 ```bash
-git clone https://github.com
+git clone https://github.com/Minimalistic-Coding/Bookscraper.git
 cd Bookscraper
 pip install -r requirements.txt
 ```
