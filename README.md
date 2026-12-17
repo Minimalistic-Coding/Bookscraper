@@ -19,7 +19,7 @@ For every product listing, the scraper visits the individual product detail page
 | Tipping the Velvet | £53.74 | Rating: One / Five | In stock (20 available) | `https://books.toscrape.com/media/cache/08/e9/08e94f3731d7d6b760dfbfbc02ca5c62.jpg` |
 | Soumission | £50.10 | Rating: One / Five | In stock (20 available) | `https://books.toscrape.com/media/cache/ee/cf/eecfe998905e455df12064dba399c075.jpg` |
 
-*(Full product descriptions and additional rows are included in [`sample_data/sample_csv_output.csv`](./sample_data/sample_csv_output.csv).)*
+*(Full product descriptions and additional rows are included in [`sample data/sample_csv_output.csv`](./sample data/sample_csv_output.csv).)*
 
 ## Key Features
 * **Parallel Execution:** Uses `ThreadPoolExecutor` to fetch catalog pages and individual product pages concurrently for high-speed extraction.
@@ -39,13 +39,13 @@ pip install -r requirements.txt
 ### 2. Run the scraper
 ```bash
 # Default: scrapes 1 page (20 books) and saves to books.csv
-python scraper.py
+python bookscraper.py
 
 # Scrape 5 pages (100 books) and export as an Excel file
-python scraper.py --pages 5 --format xlsx
+python bookscraper.py --pages 5 --format xlsx
 
 # Custom output filename using short flags
-python scraper.py -p 3 -f csv -n sample_books
+python bookscraper.py -p 3 -f csv -n sample_books
 ```
 
 ### CLI Options
