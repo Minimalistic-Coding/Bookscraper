@@ -11,7 +11,7 @@ For every product listing, the scraper visits the individual product detail page
 * **Description:** Full product summary
 * **Cover:** Direct URL to the high-resolution cover image
 
-## Sample Output (`sample_data/sample_csv_output.csv`)
+## Sample Output (`sample data/sample_csv_output.csv`)
 
 | Name | Price | Rating | Availability | Cover |
 | :--- | :--- | :--- | :--- | :--- |
@@ -19,7 +19,7 @@ For every product listing, the scraper visits the individual product detail page
 | Tipping the Velvet | £53.74 | Rating: One / Five | In stock (20 available) | `https://books.toscrape.com/media/cache/08/e9/08e94f3731d7d6b760dfbfbc02ca5c62.jpg` |
 | Soumission | £50.10 | Rating: One / Five | In stock (20 available) | `https://books.toscrape.com/media/cache/ee/cf/eecfe998905e455df12064dba399c075.jpg` |
 
-*(Full product descriptions and additional rows are included in [`sample data/sample_csv_output.csv`](./sample data/sample_csv_output.csv).)*
+*(Full product descriptions and additional rows are included in [`sample data/sample_csv_output.csv`](sample%20data/sample_csv_output.csv).)*
 
 ## Key Features
 * **Parallel Execution:** Uses `ThreadPoolExecutor` to fetch catalog pages and individual product pages concurrently for high-speed extraction.
